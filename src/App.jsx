@@ -16,11 +16,11 @@ function App() {
       <h1>SUM OF TWO NUMBERS</h1>
 
       <label htmlFor="number1">NUMBER 1: </label>
-      <input value={number1} type="number" id="number1" placeholder="0" onChange={(e) => setNumber1(e.target.value)}/>
+      <input value={number1} type="number" id="number1" placeholder="0" onChange={e => setNumber1(e.target.value)}/>
       <br/>
 
       <label htmlFor="number2">NUMBER 2: </label>
-      <input value={number2} type="number" id="number2" placeholder="0" onChange={(e) => setNumber2(e.target.value)}/>
+      <input value={number2} type="number" id="number2" placeholder="0" onChange={e => setNumber2(e.target.value)}/>
       <br/>
 
       <button id="buttonsum" onClick={get_and_sum_number}>SUM</button>
